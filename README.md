@@ -83,8 +83,5 @@ HR-Analytics-Dashboard/
 
 B.Tech Computer Science Student
 
-GitHub: [Your GitHub Profile](https://github.com/)
+GitHub: https://github.com/jyoti661
 
----
-
-⭐ If you find this project useful, consider giving this repository a star!
