@@ -17,7 +17,6 @@ The dashboard helps HR teams understand employee demographics, workforce distrib
 ## 🛠️ Tools & Technologies
 
 - **Power BI** – Dashboard development and data visualization.
-- **Microsoft Excel** – Data preparation (if used).
 - **Data Analytics** – KPI analysis and reporting.
 
 ## 📈 Dashboard Features
